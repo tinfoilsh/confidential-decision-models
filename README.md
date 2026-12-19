@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-decision-models
 
 One enclave serving the three vllm-sr **structured-decision models** (typed
